@@ -5,7 +5,7 @@ FROM python:3.12-alpine
 WORKDIR /app
 
 # Programm, Versionsnummer und Preisliste ins Image kopieren
-COPY konfigurator.py VERSION preisliste-2026.json ./
+COPY konfigurator.py VERSION preisliste-2026.json preisliste-2027.json ./
 
 EXPOSE 8080
 
